@@ -1,0 +1,21 @@
+{
+  "version": 4,
+  "configurations": [
+    {
+      "name": "Keil-TinyML",
+      "includePath": [
+        "${workspaceFolder}/Core/Inc",
+        "C:/Keil_v5/ARM/ARMCLANG/include",
+        "C:/Keil_v5/ARM/PACKS/STMicroelectronics/STM32L4xx_DFP/**",
+        "${workspaceFolder}/tflite-micro",
+        "${workspaceFolder}/cmsis/CMSIS_NN/Include"
+      ],
+      "defines": [
+        "USE_HAL_DRIVER",
+        "STM32L476xx"
+      ],
+      "compilerPath": "C:/Keil_v5/ARM/ARMCLANG/bin/armclang.exe",
+      "intelliSenseMode": "clang-arm"
+    }
+  ]
+}

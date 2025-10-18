@@ -1,0 +1,18 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build via Keil",
+      "type": "shell",
+      "command": "\"C:\\Keil_v5\\UV4\\UV4.exe\"",
+      "args": [
+        "-b",
+        "${workspaceFolder}\\Project.uvprojx",
+        "-j0",
+        "-o",
+        "build.log"
+      ],
+      "problemMatcher": []
+    }
+  ]
+}
